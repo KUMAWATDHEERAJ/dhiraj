@@ -1,0 +1,64 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A cosmetic product available for wholesale",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "brand": { "type": "string" },
+        "name": { "type": "string" },
+        "variant": { "type": "string" },
+        "mrp": { "type": "number" },
+        "wholesalePrice": { "type": "number" },
+        "discountPercentage": { "type": "number" },
+        "minOrderQuantity": { "type": "number" },
+        "stock": { "type": "number" },
+        "imageUrl": { "type": "string" },
+        "category": { "type": "string" }
+      },
+      "required": ["id", "brand", "name", "wholesalePrice", "stock"]
+    },
+    "User": {
+      "title": "User",
+      "description": "A wholesale customer",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "businessName": { "type": "string" },
+        "mobile": { "type": "string" },
+        "gstNumber": { "type": "string" }
+      },
+      "required": ["id", "name", "mobile"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "A wholesale order",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "items": { "type": "array" },
+        "totalAmount": { "type": "number" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "items", "totalAmount", "status", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": "Product",
+      "description": "Wholesale products"
+    },
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Customer profiles"
+    },
+    "/orders/{orderId}": {
+      "schema": "Order",
+      "description": "Customer orders"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Bhumika Beauty Wholesale",
+  "description": "A premium cosmetic wholesale e-commerce platform for beauty parlours and salons across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
