@@ -9,6 +9,7 @@ import AdminView from './pages/AdminView';
 import CompareModal from './components/CompareModal';
 import LoginModal from './components/LoginModal';
 import { Sparkles, MessageCircle, ShieldAlert, Award, FileText, Check } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 export default function App() {
   const { activeTab, setActiveTab, language } = useApp();
@@ -52,6 +53,9 @@ export default function App() {
 
       {/* Global OTP Login Dialog popup */}
       <LoginModal />
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
 
       {/* Floating Instant Bulk WhatsApp helpline */}
       <a 
